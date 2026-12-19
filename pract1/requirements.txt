@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+requests==2.34.2
+tabulate==0.10.0
+warcio==1.8.2

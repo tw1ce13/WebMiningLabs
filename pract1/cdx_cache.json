@@ -1,0 +1,86 @@
+{
+  "crawl": "CC-MAIN-2025-30",
+  "records": [
+    {
+      "url": "https://pstu.ru/about/",
+      "timestamp": "20250719062525",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906232374.90/warc/CC-MAIN-20250719041454-20250719071454-00956.warc.gz",
+      "offset": "412428705",
+      "length": "31191",
+      "title": "Университет",
+      "fragment": "Университет Сведения об образовательной организации Основные сведения Структура и органы управления образовательной организации Документы Образование Информация об образовательных программах университета Перечень реализуемых образовательных программ Информация об основных образовательных программах Реализуемые образовательные программы Уровни образ"
+    },
+    {
+      "url": "https://pstu.ru/departments/centres/ing/about/",
+      "timestamp": "20250719062511",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906232374.90/warc/CC-MAIN-20250719041454-20250719071454-00454.warc.gz",
+      "offset": "392297941",
+      "length": "25867",
+      "title": "О нас",
+      "fragment": "Факультеты Институт дорожного строительства и транспорта История института Кафедра Автомобили и технологические машины (АТМ) Кафедра Автомобильные дороги и мосты (АДМ) Партнеры института Программы повышения квалификации Аэрокосмический факультет Кафедра Авиационные двигатели (АД) Кафедра Дизайн, графика и начертательная геометрия (ДГНГ) Кафедра Мех"
+    },
+    {
+      "url": "https://do.pstu.ru",
+      "timestamp": "20250718194148",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906231464.92/warc/CC-MAIN-20250718185504-20250718215504-00050.warc.gz",
+      "offset": "168064873",
+      "length": "9210",
+      "title": "Дистанционное обучение ПНИПУ",
+      "fragment": "Перейти к основному содержанию Боковая панель В начало Дополнительно Русский ‎(ru)‎ Русский ‎(ru)‎ English ‎(en)‎ Вы используете гостевой доступ Вход В начало Дистанционное обучение ПНИПУ Вы используете гостевой доступ ( Вход ) Copyright © РЦИ ПНИПУ"
+    },
+    {
+      "url": "https://270.msu.ru/",
+      "timestamp": "20250714085830",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751905934015.89/warc/CC-MAIN-20250714075639-20250714105639-00018.warc.gz",
+      "offset": "41863097",
+      "length": "14656",
+      "title": "270 лет Московскому университету",
+      "fragment": "Поздравления Издания Медиа Мероприятия Брендбук Новости Нас поздравляют: Все поздравления 270 шагов к 270-летию МГУ За 270 дней до юбилея стартовал проект «270 шагов к 270-летию МГУ», в рамках которого мы осветим основные вехи в истории Московского университета. Каждый день вы будете узнавать новые факты о том, как развивался университет, какие люд"
+    },
+    {
+      "url": "https://audit.msu.ru/",
+      "timestamp": "20250716215706",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751905934376.61/warc/CC-MAIN-20250716194429-20250716224429-00578.warc.gz",
+      "offset": "83343268",
+      "length": "20979",
+      "title": "Высшая школа государственного аудита — Факультет Московского Государственного Университета имени М.В. Ломоносова",
+      "fragment": "270 лет Московскому университету Повышение квалификации для руководителей и кураторов СНО Программа повышения квалификации «Аудит информационной безопасности» Повышение квалификации «Цифровые методы противодействия утечке персональных данных в корпоративной сети» Подготовительные курсы Обществознание – интенсивный курс подготовки к поступлению в МГ"
+    },
+    {
+      "url": "https://gelion.agro.msu.ru/",
+      "timestamp": "20250720130047",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906237204.95/warc/CC-MAIN-20250720113954-20250720143954-00710.warc.gz",
+      "offset": "224597494",
+      "length": "7263",
+      "title": "Home",
+      "fragment": "Gelion Sign in English Русский Home Scope Partners Support Downloads Our team Contacts Gelion hyperspectral, multispectral and photo image processing program Gelion hyperspectral, multispectral and photo image processing program Gelion hyperspectral, multispectral and photo image processing program Gelion hyperspectral, multispectral and photo imag"
+    },
+    {
+      "url": "https://ai.mipt.ru/",
+      "timestamp": "20250718164332",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906231287.86/warc/CC-MAIN-20250718154642-20250718184642-00692.warc.gz",
+      "offset": "49255202",
+      "length": "28507",
+      "title": "ЦК НТИ",
+      "fragment": "Форма обратной связи Имя отправителя Тип обращения Сотрудничество Задать вопрос Другое Текст сообщения Отправить «Нажимая на кнопку, вы даете согласие на обработку персональных данных и соглашаетесь c политикой конфиденциальности» Центр Компетенций О Центре Консорциум Инфраструктура Контакты Команды и продукты ДК ВТН ИИ Программа НТИ 18-22 Новости "
+    },
+    {
+      "url": "https://actp.mipt.ru/",
+      "timestamp": "20250719122257",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751906234134.85/warc/CC-MAIN-20250719103157-20250719133157-00910.warc.gz",
+      "offset": "57204107",
+      "length": "24560",
+      "title": "Abrikosov Center for Theoretical Physics",
+      "fragment": "Team Data base News Seminars Publications Login The INTERNATIONAL CONFERENCE on Theoretical Physics and New Technologies (ICTPT-2024) learn more Seminar 28 May 11.00 on 28-th May at 11.00, Moscow time, ACTP will hold a seminar \"Moiré exciton-polaritons on a triangular electron-spin lattice\" by Prof. Anvar Baimuratov (Skoltech). Seminar 21 May 11.00"
+    },
+    {
+      "url": "https://bbb.mipt.ru/b/",
+      "timestamp": "20250715193637",
+      "filename": "crawl-data/CC-MAIN-2025-30/segments/1751905934168.55/warc/CC-MAIN-20250715183257-20250715213257-00271.warc.gz",
+      "offset": "95244704",
+      "length": "13152",
+      "title": "BigBlueButton",
+      "fragment": "Sign in Sign up Welcome to BigBlueButton. Greenlight is a simple front-end for your BigBlueButton open-source web conferencing server. You can create your own rooms to host sessions, or join others using a short and convenient link. Watch our tutorial on using Greenlight Greenlight Features Personalized Rooms Recording Management Custom Designs Use"
+    }
+  ]
+}
