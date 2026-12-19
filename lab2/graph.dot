@@ -1,0 +1,219 @@
+digraph Articles {
+	graph [bgcolor=white outputorder=edgesfirst overlap=false pack=35 pad=0.30 sep="+21" splines=true start=42]
+	node [color="#467B9E" fontname=Arial fontsize=11 margin="0.14,0.09" shape=box style="rounded,filled"]
+	edge [arrowsize=0.6 color="#90AFC2" len=3.2 penwidth=0.8]
+	p0 [label="Металлургия" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#135B60" fontcolor=white tooltip="Металлургия · 17 входящих ссылок"]
+	p1 [label="Чёрная металлургия" URL="https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#135B60" fontcolor=white tooltip="Чёрная металлургия · 16 входящих ссылок"]
+	p2 [label="Легирование
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#135B60" fontcolor=white tooltip="Легирование (металлургия) · 14 входящих ссылок"]
+	p3 [label="Металлургия Украины" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B" fillcolor="#135B60" fontcolor=white tooltip="Металлургия Украины · 10 входящих ссылок"]
+	p4 [label="Порошковая металлургия" URL="https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D0%BE%D1%88%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Порошковая металлургия · 6 входящих ссылок"]
+	p5 [label="Цветная металлургия" URL="https://ru.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#135B60" fontcolor=white tooltip="Цветная металлургия · 11 входящих ссылок"]
+	p6 [label="Плазменная металлургия" URL="https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D0%B7%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Плазменная металлургия · 5 входящих ссылок"]
+	p7 [label="Палета (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%B5%D1%82%D0%B0_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Палета (металлургия) · 0 входящих ссылок"]
+	p8 [label="Штейн (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A8%D1%82%D0%B5%D0%B9%D0%BD_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Штейн (металлургия) · 8 входящих ссылок"]
+	p9 [label="Цветная металлургия
+России" URL="https://ru.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Цветная металлургия России · 2 входящих ссылок"]
+	p10 [label="Примесь (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%81%D1%8C_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Примесь (металлургия) · 1 входящих ссылок"]
+	p11 [label="Цветная металлургия
+Украины" URL="https://ru.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Цветная металлургия Украины · 2 входящих ссылок"]
+	p12 [label="Файнштейн
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Файнштейн (металлургия) · 2 входящих ссылок"]
+	p13 [label="Конвертирование
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Конвертирование (металлургия) · 0 входящих ссылок"]
+	p14 [label="Отпуск (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Отпуск (металлургия) · 2 входящих ссылок"]
+	p15 [label="Лигатура (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B3%D0%B0%D1%82%D1%83%D1%80%D0%B0_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Лигатура (металлургия) · 1 входящих ссылок"]
+	p16 [label="Малая металлургия" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Малая металлургия · 0 входящих ссылок"]
+	p17 [label="Брикет (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D0%BA%D0%B5%D1%82_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#135B60" fontcolor=white tooltip="Брикет (металлургия) · 10 входящих ссылок"]
+	p18 [label="Основность (в
+металлургии)" URL="https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C_(%D0%B2_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D0%B8)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Основность (в металлургии) · 2 входящих ссылок"]
+	p19 [label="Металлургия России" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Металлургия России · 9 входящих ссылок"]
+	p20 [label="Чёрная металлургия
+Украины" URL="https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Чёрная металлургия Украины · 2 входящих ссылок"]
+	p21 [label="День металлурга" URL="https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D1%8C_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B0" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="День металлурга · 0 входящих ссылок"]
+	p22 [label="Металлургия
+Азербайджана" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%D0%B0" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Металлургия Азербайджана · 1 входящих ссылок"]
+	p23 [label="Рондель (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BD%D0%B4%D0%B5%D0%BB%D1%8C_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Рондель (металлургия) · 0 входящих ссылок"]
+	p24 [label="Агломерат
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D0%BB%D0%BE%D0%BC%D0%B5%D1%80%D0%B0%D1%82_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#135B60" fontcolor=white tooltip="Агломерат (металлургия) · 12 входящих ссылок"]
+	p25 [label="Агломерация
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D0%BB%D0%BE%D0%BC%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#135B60" fontcolor=white tooltip="Агломерация (металлургия) · 10 входящих ссылок"]
+	p26 [label="Чёрная металлургия
+России" URL="https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Чёрная металлургия России · 3 входящих ссылок"]
+	p27 [label="Старение (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Старение (металлургия) · 1 входящих ссылок"]
+	p28 [label="Сорбит (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%80%D0%B1%D0%B8%D1%82_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Сорбит (металлургия) · 2 входящих ссылок"]
+	p29 [label="Гомогенизация
+(металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BC%D0%BE%D0%B3%D0%B5%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Гомогенизация (металлургия) · 0 входящих ссылок"]
+	p30 [label="Перлит (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%BB%D0%B8%D1%82_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Перлит (металлургия) · 2 входящих ссылок"]
+	p31 [label="Вакуумная металлургия" URL="https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BA%D1%83%D1%83%D0%BC%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Вакуумная металлургия · 5 входящих ссылок"]
+	p32 [label="Металлургия
+(издательство)" URL="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F_(%D0%B8%D0%B7%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Металлургия (издательство) · 8 входящих ссылок"]
+	p33 [label="Феррит (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D1%80%D0%B8%D1%82_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Феррит (металлургия) · 2 входящих ссылок"]
+	p34 [label="Прибыль (металлургия)" URL="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%D1%8C_(%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%D0%B8%D1%8F)" fillcolor="#E6F3FA" fontcolor="#123F5A" tooltip="Прибыль (металлургия) · 0 входящих ссылок"]
+	p24 -> p25
+	p24 -> p17
+	p24 -> p2
+	p24 -> p1
+	p25 -> p24
+	p25 -> p17
+	p25 -> p2
+	p25 -> p0
+	p25 -> p18
+	p25 -> p4
+	p25 -> p1
+	p17 -> p24
+	p17 -> p25
+	p17 -> p32
+	p17 -> p5
+	p17 -> p1
+	p31 -> p24
+	p31 -> p25
+	p31 -> p17
+	p31 -> p2
+	p31 -> p0
+	p31 -> p32
+	p31 -> p19
+	p31 -> p3
+	p31 -> p6
+	p31 -> p4
+	p31 -> p5
+	p31 -> p1
+	p31 -> p8
+	p29 -> p2
+	p21 -> p0
+	p13 -> p0
+	p13 -> p12
+	p13 -> p5
+	p13 -> p1
+	p13 -> p8
+	p2 -> p24
+	p2 -> p25
+	p2 -> p17
+	p2 -> p15
+	p2 -> p0
+	p2 -> p14
+	p2 -> p1
+	p15 -> p2
+	p15 -> p0
+	p15 -> p1
+	p0 -> p24
+	p0 -> p25
+	p0 -> p17
+	p0 -> p31
+	p0 -> p2
+	p0 -> p32
+	p0 -> p19
+	p0 -> p3
+	p0 -> p18
+	p0 -> p6
+	p0 -> p4
+	p0 -> p5
+	p0 -> p1
+	p0 -> p8
+	p32 -> p0
+	p32 -> p5
+	p32 -> p1
+	p22 -> p0
+	p22 -> p19
+	p22 -> p3
+	p22 -> p5
+	p22 -> p1
+	p19 -> p0
+	p19 -> p22
+	p19 -> p3
+	p19 -> p9
+	p19 -> p1
+	p19 -> p26
+	p3 -> p0
+	p3 -> p11
+	p3 -> p1
+	p3 -> p20
+	p18 -> p24
+	p18 -> p17
+	p18 -> p32
+	p14 -> p27
+	p7 -> p24
+	p7 -> p25
+	p30 -> p2
+	p30 -> p28
+	p30 -> p33
+	p6 -> p24
+	p6 -> p25
+	p6 -> p17
+	p6 -> p31
+	p6 -> p2
+	p6 -> p0
+	p6 -> p32
+	p6 -> p19
+	p6 -> p3
+	p6 -> p4
+	p6 -> p5
+	p6 -> p1
+	p6 -> p8
+	p4 -> p24
+	p4 -> p25
+	p4 -> p17
+	p4 -> p31
+	p4 -> p2
+	p4 -> p0
+	p4 -> p32
+	p4 -> p19
+	p4 -> p3
+	p4 -> p6
+	p4 -> p5
+	p4 -> p1
+	p4 -> p8
+	p34 -> p0
+	p10 -> p2
+	p10 -> p0
+	p28 -> p2
+	p28 -> p14
+	p28 -> p30
+	p28 -> p33
+	p12 -> p10
+	p12 -> p8
+	p33 -> p2
+	p33 -> p30
+	p33 -> p28
+	p5 -> p24
+	p5 -> p25
+	p5 -> p17
+	p5 -> p31
+	p5 -> p2
+	p5 -> p0
+	p5 -> p32
+	p5 -> p19
+	p5 -> p3
+	p5 -> p6
+	p5 -> p4
+	p5 -> p1
+	p5 -> p8
+	p9 -> p0
+	p9 -> p19
+	p9 -> p26
+	p11 -> p3
+	p11 -> p5
+	p11 -> p20
+	p1 -> p24
+	p1 -> p25
+	p1 -> p17
+	p1 -> p31
+	p1 -> p2
+	p1 -> p0
+	p1 -> p32
+	p1 -> p19
+	p1 -> p3
+	p1 -> p6
+	p1 -> p4
+	p1 -> p5
+	p1 -> p26
+	p1 -> p8
+	p26 -> p24
+	p26 -> p19
+	p26 -> p9
+	p26 -> p1
+	p20 -> p3
+	p20 -> p11
+	p8 -> p12
+	p8 -> p5
+}

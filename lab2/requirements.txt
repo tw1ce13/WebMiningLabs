@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+graphviz==0.21
+requests==2.34.2
+matplotlib==3.11.2
