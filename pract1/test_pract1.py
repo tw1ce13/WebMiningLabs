@@ -56,3 +56,18 @@ class TestSearch(unittest.TestCase):
             page(
                 {"filename": "bad.gz", "offset": 0, "length": 10, "url": "https://a.ru"}
             )
+
+    def test_auto_source(self):
+        import requests
+        from pract1 import index_rows
+
+        response = requests.Response()
+        response.status_code = 504
+        with (
+            patch("pract1.api", side_effect=requests.HTTPError(response=response)),
+            patch("pract1.direct", return_value=["row"]) as read,
+        ):
+            self.assertEqual(index_rows("auto", "pstu.ru", 3), ["row"])
+            read.assert_called_once_with("pstu.ru", 3)
+            response.status_code = 403
+            self.assertRaises(requests.HTTPError, index_rows, "auto", "pstu.ru", 3)

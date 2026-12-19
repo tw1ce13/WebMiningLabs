@@ -52,10 +52,33 @@ def search(rows, args):
             break
 
 
+def index_rows(source, domain, limit):
+    if source == "direct":
+        return direct(domain, limit)
+    try:
+        return api(domain, limit)
+    except requests.RequestException as exc:
+        temporary = exc.response is None or exc.response.status_code in (
+            500,
+            502,
+            503,
+            504,
+        )
+        if source != "auto" or not temporary:
+            raise
+        print(
+            "CDX API временно недоступен. Читаю файлы индекса Common Crawl.",
+            file=sys.stderr,
+        )
+        return direct(domain, limit)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("keywords", nargs="*", help="Слова в адресе")
-    parser.add_argument("--source", choices=["api", "direct", "sample"], default="api")
+    parser.add_argument(
+        "--source", choices=["auto", "api", "direct", "sample"], default="auto"
+    )
     parser.add_argument("--domain", help="Домен вместе с поддоменами")
     parser.add_argument(
         "--text", nargs="+", default=[], help="Все слова должны встретиться в тексте"
@@ -79,9 +102,7 @@ def main():
         if not args.domain:
             parser.error("Для сетевого поиска нужен --domain")
         try:
-            rows = (direct if args.source == "direct" else api)(
-                args.domain, args.scan_limit
-            )
+            rows = index_rows(args.source, args.domain, args.scan_limit)
         except (requests.RequestException, ValueError, OSError) as exc:
             parser.exit(
                 1,
