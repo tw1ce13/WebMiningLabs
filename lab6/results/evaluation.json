@@ -1,0 +1,124 @@
+{
+  "archive_sha256": "696d65a3dfceac7c45750ad32df2c259311949efec81f0f144fdfb91ebc9e436",
+  "config": {
+    "train_fraction": 0.8,
+    "positive_rating": 4.0,
+    "seed": 42,
+    "svd": {
+      "n_factors": 50,
+      "n_epochs": 20
+    },
+    "als": {
+      "factors": 48,
+      "iterations": 20,
+      "regularization": 0.1,
+      "alpha": 12.0
+    },
+    "mmr": {
+      "lambda": 0.8,
+      "pool_size": 100
+    }
+  },
+  "k_values": [
+    5,
+    10,
+    20
+  ],
+  "models": [
+    "popular",
+    "content",
+    "svd",
+    "als",
+    "als_mmr"
+  ],
+  "evaluated_users": 116,
+  "positives_in_test": 9326,
+  "positives_outside_catalog": 1283,
+  "history_groups": {
+    "all": 116,
+    "cold": 88,
+    "warm": 28,
+    "1-19": 1,
+    "20+": 27
+  },
+  "als_minus_popular": [
+    {
+      "group": "all",
+      "k": 5,
+      "ndcg_difference": 0.00014548863026880472,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.01492036231922263,
+        0.012200916558731737
+      ],
+      "wins": 6,
+      "ties": 106,
+      "losses": 4
+    },
+    {
+      "group": "all",
+      "k": 10,
+      "ndcg_difference": 0.0014358659967456666,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.012684561329154588,
+        0.014260045211329488
+      ],
+      "wins": 7,
+      "ties": 105,
+      "losses": 4
+    },
+    {
+      "group": "all",
+      "k": 20,
+      "ndcg_difference": 0.0021603106004824944,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.008907504643702144,
+        0.01169299670977043
+      ],
+      "wins": 8,
+      "ties": 103,
+      "losses": 5
+    },
+    {
+      "group": "warm",
+      "k": 5,
+      "ndcg_difference": 0.0006027386111136206,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.06212180391048435,
+        0.05076438897762129
+      ],
+      "wins": 6,
+      "ties": 18,
+      "losses": 4
+    },
+    {
+      "group": "warm",
+      "k": 10,
+      "ndcg_difference": 0.005948587700803478,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.05322844236929647,
+        0.05952688592957185
+      ],
+      "wins": 7,
+      "ties": 17,
+      "losses": 4
+    },
+    {
+      "group": "warm",
+      "k": 20,
+      "ndcg_difference": 0.008949858201998905,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.03715402260615941,
+        0.049064616655391545
+      ],
+      "wins": 8,
+      "ties": 15,
+      "losses": 5
+    }
+  ]
+}

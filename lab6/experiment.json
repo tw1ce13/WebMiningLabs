@@ -1,0 +1,8 @@
+{
+  "train_fraction": 0.8,
+  "positive_rating": 4.0,
+  "seed": 42,
+  "svd": {"n_factors": 50, "n_epochs": 20},
+  "als": {"factors": 48, "iterations": 20, "regularization": 0.1, "alpha": 12.0},
+  "mmr": {"lambda": 0.8, "pool_size": 100}
+}

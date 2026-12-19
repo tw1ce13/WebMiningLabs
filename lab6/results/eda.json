@@ -1,0 +1,29 @@
+{
+  "ratings": 100836,
+  "users": 610,
+  "movies_in_catalog": 9742,
+  "rated_movies": 9724,
+  "sparsity": 0.9830317267467884,
+  "mean_ratings_per_user": 165.30491803278687,
+  "median_ratings_per_user": 70.5,
+  "max_ratings_per_user": 2698,
+  "train_ratings": 80668,
+  "test_ratings": 20168,
+  "train_users": 522,
+  "test_users": 116,
+  "train_movies": 7867,
+  "train_sparsity": 0.980356374924694,
+  "cutoff_utc": "2016-03-22T08:26:11+00:00",
+  "rating_distribution": {
+    "0.5": 1370,
+    "1.0": 2811,
+    "1.5": 1791,
+    "2.0": 7551,
+    "2.5": 5550,
+    "3.0": 20047,
+    "3.5": 13136,
+    "4.0": 26818,
+    "4.5": 8551,
+    "5.0": 13211
+  }
+}

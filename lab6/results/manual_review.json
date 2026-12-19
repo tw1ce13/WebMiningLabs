@@ -1,0 +1,750 @@
+[
+  {
+    "user_id": 15,
+    "history_count": 16,
+    "last_liked_titles": [
+      "Gods Must Be Crazy, The (1980)",
+      "Frequency (2000)",
+      "What Women Want (2000)",
+      "U-571 (2000)",
+      "(500) Days of Summer (2009)"
+    ],
+    "relevant_in_test": 50,
+    "models": {
+      "popular": [
+        {
+          "movieId": 356,
+          "title": "Forrest Gump (1994)",
+          "genres": "Comedy|Drama|Romance|War",
+          "score": 267.0,
+          "hit": true
+        },
+        {
+          "movieId": 296,
+          "title": "Pulp Fiction (1994)",
+          "genres": "Comedy|Crime|Drama|Thriller",
+          "score": 264.0,
+          "hit": true
+        },
+        {
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "score": 256.0,
+          "hit": true
+        },
+        {
+          "movieId": 593,
+          "title": "Silence of the Lambs, The (1991)",
+          "genres": "Crime|Horror|Thriller",
+          "score": 235.0,
+          "hit": false
+        },
+        {
+          "movieId": 2571,
+          "title": "Matrix, The (1999)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "score": 219.0,
+          "hit": true
+        },
+        {
+          "movieId": 480,
+          "title": "Jurassic Park (1993)",
+          "genres": "Action|Adventure|Sci-Fi|Thriller",
+          "score": 218.0,
+          "hit": false
+        },
+        {
+          "movieId": 110,
+          "title": "Braveheart (1995)",
+          "genres": "Action|Drama|War",
+          "score": 212.0,
+          "hit": false
+        },
+        {
+          "movieId": 260,
+          "title": "Star Wars: Episode IV - A New Hope (1977)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 206.0,
+          "hit": true
+        },
+        {
+          "movieId": 589,
+          "title": "Terminator 2: Judgment Day (1991)",
+          "genres": "Action|Sci-Fi",
+          "score": 200.0,
+          "hit": true
+        },
+        {
+          "movieId": 527,
+          "title": "Schindler's List (1993)",
+          "genres": "Drama|War",
+          "score": 188.0,
+          "hit": true
+        }
+      ],
+      "content": [
+        {
+          "movieId": 1918,
+          "title": "Lethal Weapon 4 (1998)",
+          "genres": "Action|Comedy|Crime|Thriller",
+          "score": 0.462167,
+          "hit": false
+        },
+        {
+          "movieId": 2000,
+          "title": "Lethal Weapon (1987)",
+          "genres": "Action|Comedy|Crime|Drama",
+          "score": 0.4505413,
+          "hit": false
+        },
+        {
+          "movieId": 2002,
+          "title": "Lethal Weapon 3 (1992)",
+          "genres": "Action|Comedy|Crime|Drama",
+          "score": 0.4505413,
+          "hit": false
+        },
+        {
+          "movieId": 2151,
+          "title": "Gods Must Be Crazy II, The (1989)",
+          "genres": "Comedy",
+          "score": 0.3591656,
+          "hit": false
+        },
+        {
+          "movieId": 2261,
+          "title": "One Crazy Summer (1986)",
+          "genres": "Comedy",
+          "score": 0.3536432,
+          "hit": false
+        },
+        {
+          "movieId": 2482,
+          "title": "Still Crazy (1998)",
+          "genres": "Comedy|Romance",
+          "score": 0.3418147,
+          "hit": false
+        },
+        {
+          "movieId": 7215,
+          "title": "To Have and Have Not (1944)",
+          "genres": "Adventure|Drama|Romance|Thriller|War",
+          "score": 0.3315277,
+          "hit": false
+        },
+        {
+          "movieId": 3851,
+          "title": "I'm the One That I Want (2000)",
+          "genres": "Comedy",
+          "score": 0.3307461,
+          "hit": false
+        },
+        {
+          "movieId": 6750,
+          "title": "Anything Else (2003)",
+          "genres": "Comedy|Drama|Romance",
+          "score": 0.3293674,
+          "hit": false
+        },
+        {
+          "movieId": 104863,
+          "title": "What If (2013)",
+          "genres": "Comedy|Drama|Romance",
+          "score": 0.3293674,
+          "hit": false
+        }
+      ],
+      "svd": [
+        {
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "score": 4.2104417,
+          "hit": false
+        },
+        {
+          "movieId": 2329,
+          "title": "American History X (1998)",
+          "genres": "Crime|Drama",
+          "score": 4.106301,
+          "hit": true
+        },
+        {
+          "movieId": 1945,
+          "title": "On the Waterfront (1954)",
+          "genres": "Crime|Drama",
+          "score": 4.1002314,
+          "hit": false
+        },
+        {
+          "movieId": 1104,
+          "title": "Streetcar Named Desire, A (1951)",
+          "genres": "Drama",
+          "score": 4.0932322,
+          "hit": false
+        },
+        {
+          "movieId": 34405,
+          "title": "Serenity (2005)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 4.0856376,
+          "hit": false
+        },
+        {
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "score": 4.0816486,
+          "hit": false
+        },
+        {
+          "movieId": 318,
+          "title": "Shawshank Redemption, The (1994)",
+          "genres": "Crime|Drama",
+          "score": 4.0755855,
+          "hit": true
+        },
+        {
+          "movieId": 68157,
+          "title": "Inglourious Basterds (2009)",
+          "genres": "Action|Drama|War",
+          "score": 4.0717226,
+          "hit": false
+        },
+        {
+          "movieId": 922,
+          "title": "Sunset Blvd. (a.k.a. Sunset Boulevard) (1950)",
+          "genres": "Drama|Film-Noir|Romance",
+          "score": 4.0661358,
+          "hit": false
+        },
+        {
+          "movieId": 904,
+          "title": "Rear Window (1954)",
+          "genres": "Mystery|Thriller",
+          "score": 4.0457077,
+          "hit": false
+        }
+      ],
+      "als": [
+        {
+          "movieId": 2000,
+          "title": "Lethal Weapon (1987)",
+          "genres": "Action|Comedy|Crime|Drama",
+          "score": 0.3461507,
+          "hit": false
+        },
+        {
+          "movieId": 1270,
+          "title": "Back to the Future (1985)",
+          "genres": "Adventure|Comedy|Sci-Fi",
+          "score": 0.3292167,
+          "hit": true
+        },
+        {
+          "movieId": 3972,
+          "title": "Legend of Drunken Master, The (Jui kuen II) (1994)",
+          "genres": "Action|Comedy",
+          "score": 0.2997954,
+          "hit": false
+        },
+        {
+          "movieId": 733,
+          "title": "Rock, The (1996)",
+          "genres": "Action|Adventure|Thriller",
+          "score": 0.289835,
+          "hit": false
+        },
+        {
+          "movieId": 60069,
+          "title": "WALL·E (2008)",
+          "genres": "Adventure|Animation|Children|Romance|Sci-Fi",
+          "score": 0.273437,
+          "hit": false
+        },
+        {
+          "movieId": 344,
+          "title": "Ace Ventura: Pet Detective (1994)",
+          "genres": "Comedy",
+          "score": 0.2698404,
+          "hit": false
+        },
+        {
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "score": 0.2563497,
+          "hit": true
+        },
+        {
+          "movieId": 1954,
+          "title": "Rocky (1976)",
+          "genres": "Drama",
+          "score": 0.2523107,
+          "hit": false
+        },
+        {
+          "movieId": 2918,
+          "title": "Ferris Bueller's Day Off (1986)",
+          "genres": "Comedy",
+          "score": 0.2499056,
+          "hit": false
+        },
+        {
+          "movieId": 3717,
+          "title": "Gone in 60 Seconds (2000)",
+          "genres": "Action|Crime",
+          "score": 0.2496075,
+          "hit": false
+        }
+      ],
+      "als_mmr": [
+        {
+          "movieId": 2000,
+          "title": "Lethal Weapon (1987)",
+          "genres": "Action|Comedy|Crime|Drama",
+          "score": 0.3461507,
+          "hit": false
+        },
+        {
+          "movieId": 1270,
+          "title": "Back to the Future (1985)",
+          "genres": "Adventure|Comedy|Sci-Fi",
+          "score": 0.3292167,
+          "hit": true
+        },
+        {
+          "movieId": 733,
+          "title": "Rock, The (1996)",
+          "genres": "Action|Adventure|Thriller",
+          "score": 0.289835,
+          "hit": false
+        },
+        {
+          "movieId": 3972,
+          "title": "Legend of Drunken Master, The (Jui kuen II) (1994)",
+          "genres": "Action|Comedy",
+          "score": 0.2997954,
+          "hit": false
+        },
+        {
+          "movieId": 60069,
+          "title": "WALL·E (2008)",
+          "genres": "Adventure|Animation|Children|Romance|Sci-Fi",
+          "score": 0.273437,
+          "hit": false
+        },
+        {
+          "movieId": 344,
+          "title": "Ace Ventura: Pet Detective (1994)",
+          "genres": "Comedy",
+          "score": 0.2698404,
+          "hit": false
+        },
+        {
+          "movieId": 1954,
+          "title": "Rocky (1976)",
+          "genres": "Drama",
+          "score": 0.2523107,
+          "hit": false
+        },
+        {
+          "movieId": 3717,
+          "title": "Gone in 60 Seconds (2000)",
+          "genres": "Action|Crime",
+          "score": 0.2496075,
+          "hit": false
+        },
+        {
+          "movieId": 1198,
+          "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+          "genres": "Action|Adventure",
+          "score": 0.2563497,
+          "hit": true
+        },
+        {
+          "movieId": 902,
+          "title": "Breakfast at Tiffany's (1961)",
+          "genres": "Drama|Romance",
+          "score": 0.2446811,
+          "hit": false
+        }
+      ]
+    }
+  },
+  {
+    "user_id": 18,
+    "history_count": 376,
+    "last_liked_titles": [
+      "Chinatown (1974)",
+      "Fracture (2007)",
+      "Taxi Driver (1976)",
+      "2001: A Space Odyssey (1968)",
+      "Kiss Kiss Bang Bang (2005)"
+    ],
+    "relevant_in_test": 77,
+    "models": {
+      "popular": [
+        {
+          "movieId": 150,
+          "title": "Apollo 13 (1995)",
+          "genres": "Adventure|Drama|IMAX",
+          "score": 184.0,
+          "hit": false
+        },
+        {
+          "movieId": 2858,
+          "title": "American Beauty (1999)",
+          "genres": "Drama|Romance",
+          "score": 176.0,
+          "hit": false
+        },
+        {
+          "movieId": 592,
+          "title": "Batman (1989)",
+          "genres": "Action|Crime|Thriller",
+          "score": 175.0,
+          "hit": false
+        },
+        {
+          "movieId": 457,
+          "title": "Fugitive, The (1993)",
+          "genres": "Thriller",
+          "score": 173.0,
+          "hit": false
+        },
+        {
+          "movieId": 153,
+          "title": "Batman Forever (1995)",
+          "genres": "Action|Adventure|Comedy|Crime",
+          "score": 130.0,
+          "hit": false
+        },
+        {
+          "movieId": 316,
+          "title": "Stargate (1994)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 130.0,
+          "hit": false
+        },
+        {
+          "movieId": 10,
+          "title": "GoldenEye (1995)",
+          "genres": "Action|Adventure|Thriller",
+          "score": 125.0,
+          "hit": false
+        },
+        {
+          "movieId": 597,
+          "title": "Pretty Woman (1990)",
+          "genres": "Comedy|Romance",
+          "score": 125.0,
+          "hit": false
+        },
+        {
+          "movieId": 2628,
+          "title": "Star Wars: Episode I - The Phantom Menace (1999)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 123.0,
+          "hit": false
+        },
+        {
+          "movieId": 736,
+          "title": "Twister (1996)",
+          "genres": "Action|Adventure|Romance|Thriller",
+          "score": 118.0,
+          "hit": false
+        }
+      ],
+      "content": [
+        {
+          "movieId": 3763,
+          "title": "F/X (1986)",
+          "genres": "Action|Crime|Thriller",
+          "score": 0.6075286,
+          "hit": false
+        },
+        {
+          "movieId": 7445,
+          "title": "Man on Fire (2004)",
+          "genres": "Action|Crime|Drama|Mystery|Thriller",
+          "score": 0.6004775,
+          "hit": false
+        },
+        {
+          "movieId": 99005,
+          "title": "Fire with Fire (2012)",
+          "genres": "Action|Crime|Drama",
+          "score": 0.5916245,
+          "hit": false
+        },
+        {
+          "movieId": 4887,
+          "title": "One, The (2001)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "score": 0.5903501,
+          "hit": false
+        },
+        {
+          "movieId": 51412,
+          "title": "Next (2007)",
+          "genres": "Action|Sci-Fi|Thriller",
+          "score": 0.5903501,
+          "hit": false
+        },
+        {
+          "movieId": 48774,
+          "title": "Children of Men (2006)",
+          "genres": "Action|Adventure|Drama|Sci-Fi|Thriller",
+          "score": 0.5897342,
+          "hit": false
+        },
+        {
+          "movieId": 1626,
+          "title": "Fire Down Below (1997)",
+          "genres": "Action|Drama|Thriller",
+          "score": 0.5821286,
+          "hit": false
+        },
+        {
+          "movieId": 4613,
+          "title": "K-9 (1989)",
+          "genres": "Action|Comedy|Crime",
+          "score": 0.5261553,
+          "hit": false
+        },
+        {
+          "movieId": 102903,
+          "title": "Now You See Me (2013)",
+          "genres": "Crime|Mystery|Thriller",
+          "score": 0.5143708,
+          "hit": true
+        },
+        {
+          "movieId": 43917,
+          "title": "Eight Below (2006)",
+          "genres": "Action|Adventure|Drama|Romance",
+          "score": 0.5075222,
+          "hit": false
+        }
+      ],
+      "svd": [
+        {
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "score": 4.4191149,
+          "hit": false
+        },
+        {
+          "movieId": 5618,
+          "title": "Spirited Away (Sen to Chihiro no kamikakushi) (2001)",
+          "genres": "Adventure|Animation|Fantasy",
+          "score": 4.4142529,
+          "hit": false
+        },
+        {
+          "movieId": 1221,
+          "title": "Godfather: Part II, The (1974)",
+          "genres": "Crime|Drama",
+          "score": 4.3968558,
+          "hit": true
+        },
+        {
+          "movieId": 1204,
+          "title": "Lawrence of Arabia (1962)",
+          "genres": "Adventure|Drama|War",
+          "score": 4.389338,
+          "hit": false
+        },
+        {
+          "movieId": 912,
+          "title": "Casablanca (1942)",
+          "genres": "Drama|Romance",
+          "score": 4.3870588,
+          "hit": false
+        },
+        {
+          "movieId": 1193,
+          "title": "One Flew Over the Cuckoo's Nest (1975)",
+          "genres": "Drama",
+          "score": 4.3530048,
+          "hit": true
+        },
+        {
+          "movieId": 1104,
+          "title": "Streetcar Named Desire, A (1951)",
+          "genres": "Drama",
+          "score": 4.3338797,
+          "hit": false
+        },
+        {
+          "movieId": 1197,
+          "title": "Princess Bride, The (1987)",
+          "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+          "score": 4.3191187,
+          "hit": false
+        },
+        {
+          "movieId": 899,
+          "title": "Singin' in the Rain (1952)",
+          "genres": "Comedy|Musical|Romance",
+          "score": 4.2925751,
+          "hit": false
+        },
+        {
+          "movieId": 96079,
+          "title": "Skyfall (2012)",
+          "genres": "Action|Adventure|Thriller|IMAX",
+          "score": 4.27268,
+          "hit": false
+        }
+      ],
+      "als": [
+        {
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "score": 1.2625386,
+          "hit": false
+        },
+        {
+          "movieId": 2324,
+          "title": "Life Is Beautiful (La Vita è bella) (1997)",
+          "genres": "Comedy|Drama|Romance|War",
+          "score": 0.9966872,
+          "hit": true
+        },
+        {
+          "movieId": 80463,
+          "title": "Social Network, The (2010)",
+          "genres": "Drama",
+          "score": 0.9834355,
+          "hit": false
+        },
+        {
+          "movieId": 55820,
+          "title": "No Country for Old Men (2007)",
+          "genres": "Crime|Drama",
+          "score": 0.9570804,
+          "hit": false
+        },
+        {
+          "movieId": 1225,
+          "title": "Amadeus (1984)",
+          "genres": "Drama",
+          "score": 0.9315152,
+          "hit": false
+        },
+        {
+          "movieId": 4239,
+          "title": "Blow (2001)",
+          "genres": "Crime|Drama",
+          "score": 0.91594,
+          "hit": true
+        },
+        {
+          "movieId": 6,
+          "title": "Heat (1995)",
+          "genres": "Action|Crime|Thriller",
+          "score": 0.8771497,
+          "hit": true
+        },
+        {
+          "movieId": 150,
+          "title": "Apollo 13 (1995)",
+          "genres": "Adventure|Drama|IMAX",
+          "score": 0.8660827,
+          "hit": false
+        },
+        {
+          "movieId": 3793,
+          "title": "X-Men (2000)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 0.8564935,
+          "hit": true
+        },
+        {
+          "movieId": 1617,
+          "title": "L.A. Confidential (1997)",
+          "genres": "Crime|Film-Noir|Mystery|Thriller",
+          "score": 0.8337543,
+          "hit": true
+        }
+      ],
+      "als_mmr": [
+        {
+          "movieId": 750,
+          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+          "genres": "Comedy|War",
+          "score": 1.2625386,
+          "hit": false
+        },
+        {
+          "movieId": 80463,
+          "title": "Social Network, The (2010)",
+          "genres": "Drama",
+          "score": 0.9834355,
+          "hit": false
+        },
+        {
+          "movieId": 2324,
+          "title": "Life Is Beautiful (La Vita è bella) (1997)",
+          "genres": "Comedy|Drama|Romance|War",
+          "score": 0.9966872,
+          "hit": true
+        },
+        {
+          "movieId": 6,
+          "title": "Heat (1995)",
+          "genres": "Action|Crime|Thriller",
+          "score": 0.8771497,
+          "hit": true
+        },
+        {
+          "movieId": 55820,
+          "title": "No Country for Old Men (2007)",
+          "genres": "Crime|Drama",
+          "score": 0.9570804,
+          "hit": false
+        },
+        {
+          "movieId": 3793,
+          "title": "X-Men (2000)",
+          "genres": "Action|Adventure|Sci-Fi",
+          "score": 0.8564935,
+          "hit": true
+        },
+        {
+          "movieId": 150,
+          "title": "Apollo 13 (1995)",
+          "genres": "Adventure|Drama|IMAX",
+          "score": 0.8660827,
+          "hit": false
+        },
+        {
+          "movieId": 1617,
+          "title": "L.A. Confidential (1997)",
+          "genres": "Crime|Film-Noir|Mystery|Thriller",
+          "score": 0.8337543,
+          "hit": true
+        },
+        {
+          "movieId": 1233,
+          "title": "Boot, Das (Boat, The) (1981)",
+          "genres": "Action|Drama|War",
+          "score": 0.8329247,
+          "hit": false
+        },
+        {
+          "movieId": 1225,
+          "title": "Amadeus (1984)",
+          "genres": "Drama",
+          "score": 0.9315152,
+          "hit": false
+        }
+      ]
+    }
+  }
+]

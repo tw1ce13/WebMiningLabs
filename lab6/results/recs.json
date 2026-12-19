@@ -1,0 +1,2452 @@
+{
+  "popular": {
+    "15": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "18": [
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 153,
+        "title": "Batman Forever (1995)",
+        "genres": "Action|Adventure|Comedy|Crime",
+        "score": 130.0
+      },
+      {
+        "movieId": 316,
+        "title": "Stargate (1994)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 130.0
+      },
+      {
+        "movieId": 10,
+        "title": "GoldenEye (1995)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 125.0
+      },
+      {
+        "movieId": 597,
+        "title": "Pretty Woman (1990)",
+        "genres": "Comedy|Romance",
+        "score": 125.0
+      },
+      {
+        "movieId": 2628,
+        "title": "Star Wars: Episode I - The Phantom Menace (1999)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 123.0
+      },
+      {
+        "movieId": 736,
+        "title": "Twister (1996)",
+        "genres": "Action|Adventure|Romance|Thriller",
+        "score": 118.0
+      },
+      {
+        "movieId": 1197,
+        "title": "Princess Bride, The (1987)",
+        "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+        "score": 118.0
+      },
+      {
+        "movieId": 1265,
+        "title": "Groundhog Day (1993)",
+        "genres": "Comedy|Fantasy|Romance",
+        "score": 114.0
+      },
+      {
+        "movieId": 733,
+        "title": "Rock, The (1996)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 111.0
+      },
+      {
+        "movieId": 1193,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "genres": "Drama",
+        "score": 111.0
+      },
+      {
+        "movieId": 3793,
+        "title": "X-Men (2000)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 111.0
+      },
+      {
+        "movieId": 1221,
+        "title": "Godfather: Part II, The (1974)",
+        "genres": "Crime|Drama",
+        "score": 110.0
+      },
+      {
+        "movieId": 1073,
+        "title": "Willy Wonka & the Chocolate Factory (1971)",
+        "genres": "Children|Comedy|Fantasy|Musical",
+        "score": 109.0
+      },
+      {
+        "movieId": 1200,
+        "title": "Aliens (1986)",
+        "genres": "Action|Adventure|Horror|Sci-Fi",
+        "score": 109.0
+      },
+      {
+        "movieId": 349,
+        "title": "Clear and Present Danger (1994)",
+        "genres": "Action|Crime|Drama|Thriller",
+        "score": 107.0
+      },
+      {
+        "movieId": 587,
+        "title": "Ghost (1990)",
+        "genres": "Comedy|Drama|Fantasy|Romance|Thriller",
+        "score": 107.0
+      }
+    ],
+    "24": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "25": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ]
+  },
+  "content": {
+    "15": [
+      {
+        "movieId": 1918,
+        "title": "Lethal Weapon 4 (1998)",
+        "genres": "Action|Comedy|Crime|Thriller",
+        "score": 0.462167
+      },
+      {
+        "movieId": 2000,
+        "title": "Lethal Weapon (1987)",
+        "genres": "Action|Comedy|Crime|Drama",
+        "score": 0.4505413
+      },
+      {
+        "movieId": 2002,
+        "title": "Lethal Weapon 3 (1992)",
+        "genres": "Action|Comedy|Crime|Drama",
+        "score": 0.4505413
+      },
+      {
+        "movieId": 2151,
+        "title": "Gods Must Be Crazy II, The (1989)",
+        "genres": "Comedy",
+        "score": 0.3591656
+      },
+      {
+        "movieId": 2261,
+        "title": "One Crazy Summer (1986)",
+        "genres": "Comedy",
+        "score": 0.3536432
+      },
+      {
+        "movieId": 2482,
+        "title": "Still Crazy (1998)",
+        "genres": "Comedy|Romance",
+        "score": 0.3418147
+      },
+      {
+        "movieId": 7215,
+        "title": "To Have and Have Not (1944)",
+        "genres": "Adventure|Drama|Romance|Thriller|War",
+        "score": 0.3315277
+      },
+      {
+        "movieId": 3851,
+        "title": "I'm the One That I Want (2000)",
+        "genres": "Comedy",
+        "score": 0.3307461
+      },
+      {
+        "movieId": 6750,
+        "title": "Anything Else (2003)",
+        "genres": "Comedy|Drama|Romance",
+        "score": 0.3293674
+      },
+      {
+        "movieId": 104863,
+        "title": "What If (2013)",
+        "genres": "Comedy|Drama|Romance",
+        "score": 0.3293674
+      },
+      {
+        "movieId": 81788,
+        "title": "Next Three Days, The (2010)",
+        "genres": "Crime|Drama|Romance|Thriller",
+        "score": 0.3279391
+      },
+      {
+        "movieId": 1626,
+        "title": "Fire Down Below (1997)",
+        "genres": "Action|Drama|Thriller",
+        "score": 0.3121817
+      },
+      {
+        "movieId": 1292,
+        "title": "Being There (1979)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 1529,
+        "title": "Nowhere (1997)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 3051,
+        "title": "Anywhere But Here (1999)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 3200,
+        "title": "Last Detail, The (1973)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 5461,
+        "title": "Me Without You (2001)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 78116,
+        "title": "Please Give (2010)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 80572,
+        "title": "I'm Still Here (2010)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      },
+      {
+        "movieId": 87298,
+        "title": "Everything Must Go (2010)",
+        "genres": "Comedy|Drama",
+        "score": 0.2992194
+      }
+    ],
+    "18": [
+      {
+        "movieId": 3763,
+        "title": "F/X (1986)",
+        "genres": "Action|Crime|Thriller",
+        "score": 0.6075286
+      },
+      {
+        "movieId": 7445,
+        "title": "Man on Fire (2004)",
+        "genres": "Action|Crime|Drama|Mystery|Thriller",
+        "score": 0.6004775
+      },
+      {
+        "movieId": 99005,
+        "title": "Fire with Fire (2012)",
+        "genres": "Action|Crime|Drama",
+        "score": 0.5916245
+      },
+      {
+        "movieId": 4887,
+        "title": "One, The (2001)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 0.5903501
+      },
+      {
+        "movieId": 51412,
+        "title": "Next (2007)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 0.5903501
+      },
+      {
+        "movieId": 48774,
+        "title": "Children of Men (2006)",
+        "genres": "Action|Adventure|Drama|Sci-Fi|Thriller",
+        "score": 0.5897342
+      },
+      {
+        "movieId": 1626,
+        "title": "Fire Down Below (1997)",
+        "genres": "Action|Drama|Thriller",
+        "score": 0.5821286
+      },
+      {
+        "movieId": 4613,
+        "title": "K-9 (1989)",
+        "genres": "Action|Comedy|Crime",
+        "score": 0.5261553
+      },
+      {
+        "movieId": 102903,
+        "title": "Now You See Me (2013)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 0.5143708
+      },
+      {
+        "movieId": 43917,
+        "title": "Eight Below (2006)",
+        "genres": "Action|Adventure|Drama|Romance",
+        "score": 0.5075222
+      },
+      {
+        "movieId": 519,
+        "title": "RoboCop 3 (1993)",
+        "genres": "Action|Crime|Drama|Sci-Fi|Thriller",
+        "score": 0.4857452
+      },
+      {
+        "movieId": 2985,
+        "title": "RoboCop (1987)",
+        "genres": "Action|Crime|Drama|Sci-Fi|Thriller",
+        "score": 0.4857452
+      },
+      {
+        "movieId": 6595,
+        "title": "S.W.A.T. (2003)",
+        "genres": "Action|Thriller",
+        "score": 0.4841588
+      },
+      {
+        "movieId": 198,
+        "title": "Strange Days (1995)",
+        "genres": "Action|Crime|Drama|Mystery|Sci-Fi|Thriller",
+        "score": 0.4784037
+      },
+      {
+        "movieId": 5387,
+        "title": "Enough (2002)",
+        "genres": "Drama|Thriller",
+        "score": 0.4783843
+      },
+      {
+        "movieId": 101360,
+        "title": "Call, The (2013)",
+        "genres": "Drama|Thriller",
+        "score": 0.4783843
+      },
+      {
+        "movieId": 5475,
+        "title": "Z (1969)",
+        "genres": "Drama|Mystery|Thriller",
+        "score": 0.4695877
+      },
+      {
+        "movieId": 7016,
+        "title": "Over the Top (1987)",
+        "genres": "Action|Drama",
+        "score": 0.4669022
+      },
+      {
+        "movieId": 52722,
+        "title": "Spider-Man 3 (2007)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller|IMAX",
+        "score": 0.4655533
+      },
+      {
+        "movieId": 3793,
+        "title": "X-Men (2000)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 0.463637
+      }
+    ],
+    "24": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "25": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ]
+  },
+  "svd": {
+    "15": [
+      {
+        "movieId": 750,
+        "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+        "genres": "Comedy|War",
+        "score": 4.2104417
+      },
+      {
+        "movieId": 2329,
+        "title": "American History X (1998)",
+        "genres": "Crime|Drama",
+        "score": 4.106301
+      },
+      {
+        "movieId": 1945,
+        "title": "On the Waterfront (1954)",
+        "genres": "Crime|Drama",
+        "score": 4.1002314
+      },
+      {
+        "movieId": 1104,
+        "title": "Streetcar Named Desire, A (1951)",
+        "genres": "Drama",
+        "score": 4.0932322
+      },
+      {
+        "movieId": 34405,
+        "title": "Serenity (2005)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 4.0856376
+      },
+      {
+        "movieId": 1197,
+        "title": "Princess Bride, The (1987)",
+        "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+        "score": 4.0816486
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 4.0755855
+      },
+      {
+        "movieId": 68157,
+        "title": "Inglourious Basterds (2009)",
+        "genres": "Action|Drama|War",
+        "score": 4.0717226
+      },
+      {
+        "movieId": 922,
+        "title": "Sunset Blvd. (a.k.a. Sunset Boulevard) (1950)",
+        "genres": "Drama|Film-Noir|Romance",
+        "score": 4.0661358
+      },
+      {
+        "movieId": 904,
+        "title": "Rear Window (1954)",
+        "genres": "Mystery|Thriller",
+        "score": 4.0457077
+      },
+      {
+        "movieId": 1223,
+        "title": "Grand Day Out with Wallace and Gromit, A (1989)",
+        "genres": "Adventure|Animation|Children|Comedy|Sci-Fi",
+        "score": 4.0372909
+      },
+      {
+        "movieId": 912,
+        "title": "Casablanca (1942)",
+        "genres": "Drama|Romance",
+        "score": 4.024522
+      },
+      {
+        "movieId": 3275,
+        "title": "Boondock Saints, The (2000)",
+        "genres": "Action|Crime|Drama|Thriller",
+        "score": 4.0210859
+      },
+      {
+        "movieId": 1233,
+        "title": "Boot, Das (Boat, The) (1981)",
+        "genres": "Action|Drama|War",
+        "score": 4.0205812
+      },
+      {
+        "movieId": 1208,
+        "title": "Apocalypse Now (1979)",
+        "genres": "Action|Drama|War",
+        "score": 4.0067025
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 3.9978892
+      },
+      {
+        "movieId": 1204,
+        "title": "Lawrence of Arabia (1962)",
+        "genres": "Adventure|Drama|War",
+        "score": 3.9930703
+      },
+      {
+        "movieId": 899,
+        "title": "Singin' in the Rain (1952)",
+        "genres": "Comedy|Musical|Romance",
+        "score": 3.9915283
+      },
+      {
+        "movieId": 58559,
+        "title": "Dark Knight, The (2008)",
+        "genres": "Action|Crime|Drama|IMAX",
+        "score": 3.9895142
+      },
+      {
+        "movieId": 1276,
+        "title": "Cool Hand Luke (1967)",
+        "genres": "Drama",
+        "score": 3.9872173
+      }
+    ],
+    "18": [
+      {
+        "movieId": 750,
+        "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+        "genres": "Comedy|War",
+        "score": 4.4191149
+      },
+      {
+        "movieId": 5618,
+        "title": "Spirited Away (Sen to Chihiro no kamikakushi) (2001)",
+        "genres": "Adventure|Animation|Fantasy",
+        "score": 4.4142529
+      },
+      {
+        "movieId": 1221,
+        "title": "Godfather: Part II, The (1974)",
+        "genres": "Crime|Drama",
+        "score": 4.3968558
+      },
+      {
+        "movieId": 1204,
+        "title": "Lawrence of Arabia (1962)",
+        "genres": "Adventure|Drama|War",
+        "score": 4.389338
+      },
+      {
+        "movieId": 912,
+        "title": "Casablanca (1942)",
+        "genres": "Drama|Romance",
+        "score": 4.3870588
+      },
+      {
+        "movieId": 1193,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "genres": "Drama",
+        "score": 4.3530048
+      },
+      {
+        "movieId": 1104,
+        "title": "Streetcar Named Desire, A (1951)",
+        "genres": "Drama",
+        "score": 4.3338797
+      },
+      {
+        "movieId": 1197,
+        "title": "Princess Bride, The (1987)",
+        "genres": "Action|Adventure|Comedy|Fantasy|Romance",
+        "score": 4.3191187
+      },
+      {
+        "movieId": 899,
+        "title": "Singin' in the Rain (1952)",
+        "genres": "Comedy|Musical|Romance",
+        "score": 4.2925751
+      },
+      {
+        "movieId": 96079,
+        "title": "Skyfall (2012)",
+        "genres": "Action|Adventure|Thriller|IMAX",
+        "score": 4.27268
+      },
+      {
+        "movieId": 1233,
+        "title": "Boot, Das (Boat, The) (1981)",
+        "genres": "Action|Drama|War",
+        "score": 4.2719881
+      },
+      {
+        "movieId": 1199,
+        "title": "Brazil (1985)",
+        "genres": "Fantasy|Sci-Fi",
+        "score": 4.2701578
+      },
+      {
+        "movieId": 1248,
+        "title": "Touch of Evil (1958)",
+        "genres": "Crime|Film-Noir|Thriller",
+        "score": 4.2460924
+      },
+      {
+        "movieId": 475,
+        "title": "In the Name of the Father (1993)",
+        "genres": "Drama",
+        "score": 4.2387763
+      },
+      {
+        "movieId": 898,
+        "title": "Philadelphia Story, The (1940)",
+        "genres": "Comedy|Drama|Romance",
+        "score": 4.2384671
+      },
+      {
+        "movieId": 1242,
+        "title": "Glory (1989)",
+        "genres": "Drama|War",
+        "score": 4.2336985
+      },
+      {
+        "movieId": 2788,
+        "title": "Monty Python's And Now for Something Completely Different (1971)",
+        "genres": "Comedy",
+        "score": 4.2291851
+      },
+      {
+        "movieId": 1673,
+        "title": "Boogie Nights (1997)",
+        "genres": "Drama",
+        "score": 4.2272341
+      },
+      {
+        "movieId": 1288,
+        "title": "This Is Spinal Tap (1984)",
+        "genres": "Comedy",
+        "score": 4.2229416
+      },
+      {
+        "movieId": 5690,
+        "title": "Grave of the Fireflies (Hotaru no haka) (1988)",
+        "genres": "Animation|Drama|War",
+        "score": 4.2223749
+      }
+    ],
+    "24": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "25": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ]
+  },
+  "als": {
+    "15": [
+      {
+        "movieId": 2000,
+        "title": "Lethal Weapon (1987)",
+        "genres": "Action|Comedy|Crime|Drama",
+        "score": 0.3461507
+      },
+      {
+        "movieId": 1270,
+        "title": "Back to the Future (1985)",
+        "genres": "Adventure|Comedy|Sci-Fi",
+        "score": 0.3292167
+      },
+      {
+        "movieId": 3972,
+        "title": "Legend of Drunken Master, The (Jui kuen II) (1994)",
+        "genres": "Action|Comedy",
+        "score": 0.2997954
+      },
+      {
+        "movieId": 733,
+        "title": "Rock, The (1996)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 0.289835
+      },
+      {
+        "movieId": 60069,
+        "title": "WALL·E (2008)",
+        "genres": "Adventure|Animation|Children|Romance|Sci-Fi",
+        "score": 0.273437
+      },
+      {
+        "movieId": 344,
+        "title": "Ace Ventura: Pet Detective (1994)",
+        "genres": "Comedy",
+        "score": 0.2698404
+      },
+      {
+        "movieId": 1198,
+        "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+        "genres": "Action|Adventure",
+        "score": 0.2563497
+      },
+      {
+        "movieId": 1954,
+        "title": "Rocky (1976)",
+        "genres": "Drama",
+        "score": 0.2523107
+      },
+      {
+        "movieId": 2918,
+        "title": "Ferris Bueller's Day Off (1986)",
+        "genres": "Comedy",
+        "score": 0.2499056
+      },
+      {
+        "movieId": 3717,
+        "title": "Gone in 60 Seconds (2000)",
+        "genres": "Action|Crime",
+        "score": 0.2496075
+      },
+      {
+        "movieId": 4019,
+        "title": "Finding Forrester (2000)",
+        "genres": "Drama",
+        "score": 0.2486629
+      },
+      {
+        "movieId": 902,
+        "title": "Breakfast at Tiffany's (1961)",
+        "genres": "Drama|Romance",
+        "score": 0.2446811
+      },
+      {
+        "movieId": 3363,
+        "title": "American Graffiti (1973)",
+        "genres": "Comedy|Drama",
+        "score": 0.2438633
+      },
+      {
+        "movieId": 3174,
+        "title": "Man on the Moon (1999)",
+        "genres": "Comedy|Drama",
+        "score": 0.2433521
+      },
+      {
+        "movieId": 1172,
+        "title": "Cinema Paradiso (Nuovo cinema Paradiso) (1989)",
+        "genres": "Drama",
+        "score": 0.2428195
+      },
+      {
+        "movieId": 2924,
+        "title": "Drunken Master (Jui kuen) (1978)",
+        "genres": "Action|Comedy",
+        "score": 0.240149
+      },
+      {
+        "movieId": 3948,
+        "title": "Meet the Parents (2000)",
+        "genres": "Comedy",
+        "score": 0.2297053
+      },
+      {
+        "movieId": 1302,
+        "title": "Field of Dreams (1989)",
+        "genres": "Children|Drama|Fantasy",
+        "score": 0.2270455
+      },
+      {
+        "movieId": 364,
+        "title": "Lion King, The (1994)",
+        "genres": "Adventure|Animation|Children|Drama|Musical|IMAX",
+        "score": 0.2230186
+      },
+      {
+        "movieId": 2915,
+        "title": "Risky Business (1983)",
+        "genres": "Comedy",
+        "score": 0.21469
+      }
+    ],
+    "18": [
+      {
+        "movieId": 750,
+        "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+        "genres": "Comedy|War",
+        "score": 1.2625386
+      },
+      {
+        "movieId": 2324,
+        "title": "Life Is Beautiful (La Vita è bella) (1997)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 0.9966872
+      },
+      {
+        "movieId": 80463,
+        "title": "Social Network, The (2010)",
+        "genres": "Drama",
+        "score": 0.9834355
+      },
+      {
+        "movieId": 55820,
+        "title": "No Country for Old Men (2007)",
+        "genres": "Crime|Drama",
+        "score": 0.9570804
+      },
+      {
+        "movieId": 1225,
+        "title": "Amadeus (1984)",
+        "genres": "Drama",
+        "score": 0.9315152
+      },
+      {
+        "movieId": 4239,
+        "title": "Blow (2001)",
+        "genres": "Crime|Drama",
+        "score": 0.91594
+      },
+      {
+        "movieId": 6,
+        "title": "Heat (1995)",
+        "genres": "Action|Crime|Thriller",
+        "score": 0.8771497
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 0.8660827
+      },
+      {
+        "movieId": 3793,
+        "title": "X-Men (2000)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 0.8564935
+      },
+      {
+        "movieId": 1617,
+        "title": "L.A. Confidential (1997)",
+        "genres": "Crime|Film-Noir|Mystery|Thriller",
+        "score": 0.8337543
+      },
+      {
+        "movieId": 1233,
+        "title": "Boot, Das (Boat, The) (1981)",
+        "genres": "Action|Drama|War",
+        "score": 0.8329247
+      },
+      {
+        "movieId": 1193,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "genres": "Drama",
+        "score": 0.8196981
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 0.8056753
+      },
+      {
+        "movieId": 49272,
+        "title": "Casino Royale (2006)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 0.799527
+      },
+      {
+        "movieId": 97304,
+        "title": "Argo (2012)",
+        "genres": "Drama|Thriller",
+        "score": 0.7911398
+      },
+      {
+        "movieId": 4776,
+        "title": "Training Day (2001)",
+        "genres": "Crime|Drama|Thriller",
+        "score": 0.7883316
+      },
+      {
+        "movieId": 1884,
+        "title": "Fear and Loathing in Las Vegas (1998)",
+        "genres": "Adventure|Comedy|Drama",
+        "score": 0.7773013
+      },
+      {
+        "movieId": 2640,
+        "title": "Superman (1978)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 0.7718493
+      },
+      {
+        "movieId": 48774,
+        "title": "Children of Men (2006)",
+        "genres": "Action|Adventure|Drama|Sci-Fi|Thriller",
+        "score": 0.7646989
+      },
+      {
+        "movieId": 2916,
+        "title": "Total Recall (1990)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 0.7569385
+      }
+    ],
+    "24": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "25": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ]
+  },
+  "als_mmr": {
+    "15": [
+      {
+        "movieId": 2000,
+        "title": "Lethal Weapon (1987)",
+        "genres": "Action|Comedy|Crime|Drama",
+        "score": 0.3461507
+      },
+      {
+        "movieId": 1270,
+        "title": "Back to the Future (1985)",
+        "genres": "Adventure|Comedy|Sci-Fi",
+        "score": 0.3292167
+      },
+      {
+        "movieId": 733,
+        "title": "Rock, The (1996)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 0.289835
+      },
+      {
+        "movieId": 3972,
+        "title": "Legend of Drunken Master, The (Jui kuen II) (1994)",
+        "genres": "Action|Comedy",
+        "score": 0.2997954
+      },
+      {
+        "movieId": 60069,
+        "title": "WALL·E (2008)",
+        "genres": "Adventure|Animation|Children|Romance|Sci-Fi",
+        "score": 0.273437
+      },
+      {
+        "movieId": 344,
+        "title": "Ace Ventura: Pet Detective (1994)",
+        "genres": "Comedy",
+        "score": 0.2698404
+      },
+      {
+        "movieId": 1954,
+        "title": "Rocky (1976)",
+        "genres": "Drama",
+        "score": 0.2523107
+      },
+      {
+        "movieId": 3717,
+        "title": "Gone in 60 Seconds (2000)",
+        "genres": "Action|Crime",
+        "score": 0.2496075
+      },
+      {
+        "movieId": 1198,
+        "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+        "genres": "Action|Adventure",
+        "score": 0.2563497
+      },
+      {
+        "movieId": 902,
+        "title": "Breakfast at Tiffany's (1961)",
+        "genres": "Drama|Romance",
+        "score": 0.2446811
+      },
+      {
+        "movieId": 3363,
+        "title": "American Graffiti (1973)",
+        "genres": "Comedy|Drama",
+        "score": 0.2438633
+      },
+      {
+        "movieId": 1302,
+        "title": "Field of Dreams (1989)",
+        "genres": "Children|Drama|Fantasy",
+        "score": 0.2270455
+      },
+      {
+        "movieId": 364,
+        "title": "Lion King, The (1994)",
+        "genres": "Adventure|Animation|Children|Drama|Musical|IMAX",
+        "score": 0.2230186
+      },
+      {
+        "movieId": 2918,
+        "title": "Ferris Bueller's Day Off (1986)",
+        "genres": "Comedy",
+        "score": 0.2499056
+      },
+      {
+        "movieId": 4019,
+        "title": "Finding Forrester (2000)",
+        "genres": "Drama",
+        "score": 0.2486629
+      },
+      {
+        "movieId": 3174,
+        "title": "Man on the Moon (1999)",
+        "genres": "Comedy|Drama",
+        "score": 0.2433521
+      },
+      {
+        "movieId": 1172,
+        "title": "Cinema Paradiso (Nuovo cinema Paradiso) (1989)",
+        "genres": "Drama",
+        "score": 0.2428195
+      },
+      {
+        "movieId": 2924,
+        "title": "Drunken Master (Jui kuen) (1978)",
+        "genres": "Action|Comedy",
+        "score": 0.240149
+      },
+      {
+        "movieId": 1204,
+        "title": "Lawrence of Arabia (1962)",
+        "genres": "Adventure|Drama|War",
+        "score": 0.2057997
+      },
+      {
+        "movieId": 3005,
+        "title": "Bone Collector, The (1999)",
+        "genres": "Thriller",
+        "score": 0.2005866
+      }
+    ],
+    "18": [
+      {
+        "movieId": 750,
+        "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+        "genres": "Comedy|War",
+        "score": 1.2625386
+      },
+      {
+        "movieId": 80463,
+        "title": "Social Network, The (2010)",
+        "genres": "Drama",
+        "score": 0.9834355
+      },
+      {
+        "movieId": 2324,
+        "title": "Life Is Beautiful (La Vita è bella) (1997)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 0.9966872
+      },
+      {
+        "movieId": 6,
+        "title": "Heat (1995)",
+        "genres": "Action|Crime|Thriller",
+        "score": 0.8771497
+      },
+      {
+        "movieId": 55820,
+        "title": "No Country for Old Men (2007)",
+        "genres": "Crime|Drama",
+        "score": 0.9570804
+      },
+      {
+        "movieId": 3793,
+        "title": "X-Men (2000)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 0.8564935
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 0.8660827
+      },
+      {
+        "movieId": 1617,
+        "title": "L.A. Confidential (1997)",
+        "genres": "Crime|Film-Noir|Mystery|Thriller",
+        "score": 0.8337543
+      },
+      {
+        "movieId": 1233,
+        "title": "Boot, Das (Boat, The) (1981)",
+        "genres": "Action|Drama|War",
+        "score": 0.8329247
+      },
+      {
+        "movieId": 1225,
+        "title": "Amadeus (1984)",
+        "genres": "Drama",
+        "score": 0.9315152
+      },
+      {
+        "movieId": 4239,
+        "title": "Blow (2001)",
+        "genres": "Crime|Drama",
+        "score": 0.91594
+      },
+      {
+        "movieId": 82459,
+        "title": "True Grit (2010)",
+        "genres": "Western",
+        "score": 0.7101347
+      },
+      {
+        "movieId": 49272,
+        "title": "Casino Royale (2006)",
+        "genres": "Action|Adventure|Thriller",
+        "score": 0.799527
+      },
+      {
+        "movieId": 97304,
+        "title": "Argo (2012)",
+        "genres": "Drama|Thriller",
+        "score": 0.7911398
+      },
+      {
+        "movieId": 1884,
+        "title": "Fear and Loathing in Las Vegas (1998)",
+        "genres": "Adventure|Comedy|Drama",
+        "score": 0.7773013
+      },
+      {
+        "movieId": 4776,
+        "title": "Training Day (2001)",
+        "genres": "Crime|Drama|Thriller",
+        "score": 0.7883316
+      },
+      {
+        "movieId": 48774,
+        "title": "Children of Men (2006)",
+        "genres": "Action|Adventure|Drama|Sci-Fi|Thriller",
+        "score": 0.7646989
+      },
+      {
+        "movieId": 1258,
+        "title": "Shining, The (1980)",
+        "genres": "Horror",
+        "score": 0.6389
+      },
+      {
+        "movieId": 1193,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "genres": "Drama",
+        "score": 0.8196981
+      },
+      {
+        "movieId": 2194,
+        "title": "Untouchables, The (1987)",
+        "genres": "Action|Crime|Drama",
+        "score": 0.7476324
+      }
+    ],
+    "24": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ],
+    "25": [
+      {
+        "movieId": 356,
+        "title": "Forrest Gump (1994)",
+        "genres": "Comedy|Drama|Romance|War",
+        "score": 267.0
+      },
+      {
+        "movieId": 296,
+        "title": "Pulp Fiction (1994)",
+        "genres": "Comedy|Crime|Drama|Thriller",
+        "score": 264.0
+      },
+      {
+        "movieId": 318,
+        "title": "Shawshank Redemption, The (1994)",
+        "genres": "Crime|Drama",
+        "score": 256.0
+      },
+      {
+        "movieId": 593,
+        "title": "Silence of the Lambs, The (1991)",
+        "genres": "Crime|Horror|Thriller",
+        "score": 235.0
+      },
+      {
+        "movieId": 2571,
+        "title": "Matrix, The (1999)",
+        "genres": "Action|Sci-Fi|Thriller",
+        "score": 219.0
+      },
+      {
+        "movieId": 480,
+        "title": "Jurassic Park (1993)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 218.0
+      },
+      {
+        "movieId": 110,
+        "title": "Braveheart (1995)",
+        "genres": "Action|Drama|War",
+        "score": 212.0
+      },
+      {
+        "movieId": 260,
+        "title": "Star Wars: Episode IV - A New Hope (1977)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 206.0
+      },
+      {
+        "movieId": 589,
+        "title": "Terminator 2: Judgment Day (1991)",
+        "genres": "Action|Sci-Fi",
+        "score": 200.0
+      },
+      {
+        "movieId": 527,
+        "title": "Schindler's List (1993)",
+        "genres": "Drama|War",
+        "score": 188.0
+      },
+      {
+        "movieId": 780,
+        "title": "Independence Day (a.k.a. ID4) (1996)",
+        "genres": "Action|Adventure|Sci-Fi|Thriller",
+        "score": 185.0
+      },
+      {
+        "movieId": 1,
+        "title": "Toy Story (1995)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+        "score": 184.0
+      },
+      {
+        "movieId": 150,
+        "title": "Apollo 13 (1995)",
+        "genres": "Adventure|Drama|IMAX",
+        "score": 184.0
+      },
+      {
+        "movieId": 50,
+        "title": "Usual Suspects, The (1995)",
+        "genres": "Crime|Mystery|Thriller",
+        "score": 176.0
+      },
+      {
+        "movieId": 2858,
+        "title": "American Beauty (1999)",
+        "genres": "Drama|Romance",
+        "score": 176.0
+      },
+      {
+        "movieId": 47,
+        "title": "Seven (a.k.a. Se7en) (1995)",
+        "genres": "Mystery|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 592,
+        "title": "Batman (1989)",
+        "genres": "Action|Crime|Thriller",
+        "score": 175.0
+      },
+      {
+        "movieId": 1196,
+        "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+        "genres": "Action|Adventure|Sci-Fi",
+        "score": 175.0
+      },
+      {
+        "movieId": 457,
+        "title": "Fugitive, The (1993)",
+        "genres": "Thriller",
+        "score": 173.0
+      },
+      {
+        "movieId": 380,
+        "title": "True Lies (1994)",
+        "genres": "Action|Adventure|Comedy|Romance|Thriller",
+        "score": 168.0
+      }
+    ]
+  }
+}
