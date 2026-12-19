@@ -1,0 +1,50 @@
+{
+  "videos": [
+    {
+      "id": "station-2444f94d",
+      "status": "распознано",
+      "segments": 2
+    },
+    {
+      "id": "wall-8a92d397",
+      "status": "распознано",
+      "segments": 2
+    },
+    {
+      "id": "swiss-814d338e",
+      "status": "распознано",
+      "segments": 4
+    },
+    {
+      "id": "geese-41003698",
+      "status": "распознано",
+      "segments": 3
+    },
+    {
+      "id": "gull-35d2dc38",
+      "status": "распознано",
+      "segments": 1
+    },
+    {
+      "id": "park-efa556fb",
+      "status": "распознано",
+      "segments": 1
+    },
+    {
+      "id": "focus-62b1647f",
+      "status": "распознано",
+      "segments": 2
+    },
+    {
+      "id": "light-a074a718",
+      "status": "распознано",
+      "segments": 3
+    },
+    {
+      "id": "texture-ebce15d5",
+      "status": "распознано",
+      "segments": 3
+    }
+  ],
+  "errors": []
+}

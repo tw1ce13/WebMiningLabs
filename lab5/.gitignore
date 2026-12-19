@@ -1,0 +1,11 @@
+.venv/
+data/
+models/
+*.pt
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.aiff
+*.wav
+__pycache__/

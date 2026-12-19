@@ -1,0 +1,99 @@
+{
+  "videos": [
+    {
+      "id": "station-2444f94d",
+      "frames": 19,
+      "detections": 102,
+      "classes": {
+        "train": 20,
+        "person": 81,
+        "handbag": 1
+      },
+      "mean_brightness": 102.9
+    },
+    {
+      "id": "wall-8a92d397",
+      "frames": 19,
+      "detections": 22,
+      "classes": {
+        "train": 20,
+        "car": 2
+      },
+      "mean_brightness": 145.0
+    },
+    {
+      "id": "swiss-814d338e",
+      "frames": 25,
+      "detections": 13,
+      "classes": {
+        "train": 12,
+        "car": 1
+      },
+      "mean_brightness": 125.0
+    },
+    {
+      "id": "geese-41003698",
+      "frames": 20,
+      "detections": 23,
+      "classes": {
+        "bird": 19,
+        "dog": 1,
+        "sheep": 2,
+        "chair": 1
+      },
+      "mean_brightness": 149.1
+    },
+    {
+      "id": "gull-35d2dc38",
+      "frames": 20,
+      "detections": 30,
+      "classes": {
+        "bird": 30
+      },
+      "mean_brightness": 103.3
+    },
+    {
+      "id": "park-efa556fb",
+      "frames": 22,
+      "detections": 63,
+      "classes": {
+        "bird": 62,
+        "person": 1
+      },
+      "mean_brightness": 119.2
+    },
+    {
+      "id": "focus-62b1647f",
+      "frames": 20,
+      "detections": 20,
+      "classes": {
+        "person": 10,
+        "mouse": 10
+      },
+      "mean_brightness": 106.4
+    },
+    {
+      "id": "light-a074a718",
+      "frames": 20,
+      "detections": 30,
+      "classes": {
+        "cup": 10,
+        "dining table": 10,
+        "person": 10
+      },
+      "mean_brightness": 93.4
+    },
+    {
+      "id": "texture-ebce15d5",
+      "frames": 20,
+      "detections": 30,
+      "classes": {
+        "cat": 10,
+        "cup": 10,
+        "dining table": 10
+      },
+      "mean_brightness": 109.8
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,10 @@
+# Локальные пути считаются от папки этого списка. Для примера выполните demo.py.
+data/demo/station.mp4
+data/demo/wall.mp4
+data/demo/swiss.mp4
+data/demo/geese.mp4
+data/demo/gull.mp4
+data/demo/park.mp4
+data/demo/focus.mp4
+data/demo/light.mp4
+data/demo/texture.mp4

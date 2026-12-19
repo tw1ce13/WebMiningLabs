@@ -1,0 +1,59 @@
+{
+  "videos": [
+    {
+      "id": "station-2444f94d",
+      "frames": 19,
+      "step": 0.5,
+      "audio": true
+    },
+    {
+      "id": "wall-8a92d397",
+      "frames": 19,
+      "step": 0.5,
+      "audio": true
+    },
+    {
+      "id": "swiss-814d338e",
+      "frames": 25,
+      "step": 1,
+      "audio": true
+    },
+    {
+      "id": "geese-41003698",
+      "frames": 20,
+      "step": 0.75,
+      "audio": true
+    },
+    {
+      "id": "gull-35d2dc38",
+      "frames": 20,
+      "step": 0.951,
+      "audio": true
+    },
+    {
+      "id": "park-efa556fb",
+      "frames": 22,
+      "step": 1,
+      "audio": true
+    },
+    {
+      "id": "focus-62b1647f",
+      "frames": 20,
+      "step": 0.65,
+      "audio": true
+    },
+    {
+      "id": "light-a074a718",
+      "frames": 20,
+      "step": 0.6,
+      "audio": true
+    },
+    {
+      "id": "texture-ebce15d5",
+      "frames": 20,
+      "step": 0.7,
+      "audio": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,111 @@
+{
+  "sha256": "6a4c88b8fc99053ca7faf7f1ebb5a5b1996a9fae1aeb5fb604684c580add7705",
+  "cut": 0.15,
+  "events": [
+    {
+      "type": "object",
+      "text": "train",
+      "start": 0,
+      "max_count": 2,
+      "end": 9.51
+    },
+    {
+      "type": "object",
+      "text": "person",
+      "start": 0,
+      "max_count": 16,
+      "end": 4.505
+    },
+    {
+      "type": "scene",
+      "text": "Сцена 1 · train, person, handbag",
+      "start": 0,
+      "end": 9.51
+    },
+    {
+      "type": "speech",
+      "start": 0.02,
+      "end": 4.26,
+      "text": "Поезд подходит к станции, упровозы красные колеса, за",
+      "words": [
+        {
+          "text": "Поезд",
+          "time": 0.02
+        },
+        {
+          "text": "подходит",
+          "time": 0.68
+        },
+        {
+          "text": "к",
+          "time": 1.16
+        },
+        {
+          "text": "станции,",
+          "time": 1.38
+        },
+        {
+          "text": "упровозы",
+          "time": 2.26
+        },
+        {
+          "text": "красные",
+          "time": 2.82
+        },
+        {
+          "text": "колеса,",
+          "time": 3.26
+        },
+        {
+          "text": "за",
+          "time": 4.12
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "text": "handbag",
+      "start": 0.5,
+      "max_count": 1,
+      "end": 1.001
+    },
+    {
+      "type": "sound",
+      "text": "Громкий фрагмент",
+      "start": 4,
+      "end": 6.0,
+      "peak_rms": 0.16759
+    },
+    {
+      "type": "speech",
+      "start": 4.26,
+      "end": 5.64,
+      "text": "ним видны зелёные вагоны.",
+      "words": [
+        {
+          "text": "ним",
+          "time": 4.26
+        },
+        {
+          "text": "видны",
+          "time": 4.4
+        },
+        {
+          "text": "зелёные",
+          "time": 4.78
+        },
+        {
+          "text": "вагоны.",
+          "time": 5.2
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "text": "person",
+      "start": 6.006,
+      "max_count": 1,
+      "end": 7.508
+    }
+  ]
+}

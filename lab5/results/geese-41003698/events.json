@@ -1,0 +1,179 @@
+{
+  "sha256": "45941ea141e5038a35acbf10898fc521d022b12d413886033aee400948f2eaea",
+  "cut": 0.15,
+  "events": [
+    {
+      "type": "object",
+      "text": "bird",
+      "start": 0,
+      "max_count": 2,
+      "end": 2.3
+    },
+    {
+      "type": "scene",
+      "text": "Сцена 1 · bird, sheep, dog",
+      "start": 0,
+      "end": 15.0
+    },
+    {
+      "type": "speech",
+      "start": 0.08,
+      "end": 4.02,
+      "text": "В загоне собрались молодые гуси, птица тянутся к плетеной",
+      "words": [
+        {
+          "text": "В",
+          "time": 0.08
+        },
+        {
+          "text": "загоне",
+          "time": 0.5
+        },
+        {
+          "text": "собрались",
+          "time": 0.86
+        },
+        {
+          "text": "молодые",
+          "time": 1.36
+        },
+        {
+          "text": "гуси,",
+          "time": 1.88
+        },
+        {
+          "text": "птица",
+          "time": 2.64
+        },
+        {
+          "text": "тянутся",
+          "time": 2.94
+        },
+        {
+          "text": "к",
+          "time": 3.46
+        },
+        {
+          "text": "плетеной",
+          "time": 3.52
+        }
+      ]
+    },
+    {
+      "type": "sound",
+      "text": "Громкий фрагмент",
+      "start": 1,
+      "end": 2.0,
+      "peak_rms": 0.16106
+    },
+    {
+      "type": "object",
+      "text": "dog",
+      "start": 2.3,
+      "max_count": 1,
+      "end": 3.067
+    },
+    {
+      "type": "object",
+      "text": "sheep",
+      "start": 2.3,
+      "max_count": 1,
+      "end": 3.067
+    },
+    {
+      "type": "object",
+      "text": "bird",
+      "start": 3.067,
+      "max_count": 1,
+      "end": 10.733
+    },
+    {
+      "type": "speech",
+      "start": 4.02,
+      "end": 7.26,
+      "text": "кормушке, обратите внимание на серый цвет оперения,",
+      "words": [
+        {
+          "text": "кормушке,",
+          "time": 4.02
+        },
+        {
+          "text": "обратите",
+          "time": 4.92
+        },
+        {
+          "text": "внимание",
+          "time": 5.44
+        },
+        {
+          "text": "на",
+          "time": 5.72
+        },
+        {
+          "text": "серый",
+          "time": 6.12
+        },
+        {
+          "text": "цвет",
+          "time": 6.46
+        },
+        {
+          "text": "оперения,",
+          "time": 6.68
+        }
+      ]
+    },
+    {
+      "type": "sound",
+      "text": "Громкий фрагмент",
+      "start": 5,
+      "end": 7.0,
+      "peak_rms": 0.16124
+    },
+    {
+      "type": "speech",
+      "start": 7.66,
+      "end": 9.6,
+      "text": "сколько птиц подошло кормушки.",
+      "words": [
+        {
+          "text": "сколько",
+          "time": 7.66
+        },
+        {
+          "text": "птиц",
+          "time": 8.0
+        },
+        {
+          "text": "подошло",
+          "time": 8.48
+        },
+        {
+          "text": "кормушки.",
+          "time": 8.92
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "text": "sheep",
+      "start": 11.5,
+      "max_count": 1,
+      "end": 12.267
+    },
+    {
+      "type": "object",
+      "text": "bird",
+      "start": 12.267,
+      "max_count": 2,
+      "end": 15.0
+    },
+    {
+      "type": "object",
+      "text": "chair",
+      "start": 12.267,
+      "max_count": 1,
+      "end": 13.033
+    }
+  ]
+}

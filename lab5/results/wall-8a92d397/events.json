@@ -1,0 +1,115 @@
+{
+  "sha256": "77e6954a704ec57ddaf47fca94a7133c381e54de75a16e320e817aa0b56482f9",
+  "cut": 0.15,
+  "events": [
+    {
+      "type": "object",
+      "text": "train",
+      "start": 0,
+      "max_count": 2,
+      "end": 9.52
+    },
+    {
+      "type": "object",
+      "text": "car",
+      "start": 0,
+      "max_count": 1,
+      "end": 0.52
+    },
+    {
+      "type": "scene",
+      "text": "Сцена 1 · train, car",
+      "start": 0,
+      "end": 9.52
+    },
+    {
+      "type": "speech",
+      "start": 0.02,
+      "end": 3.18,
+      "text": "Поезд идет вдоль каменной стены, обратите внимание",
+      "words": [
+        {
+          "text": "Поезд",
+          "time": 0.02
+        },
+        {
+          "text": "идет",
+          "time": 0.68
+        },
+        {
+          "text": "вдоль",
+          "time": 0.88
+        },
+        {
+          "text": "каменной",
+          "time": 1.28
+        },
+        {
+          "text": "стены,",
+          "time": 1.62
+        },
+        {
+          "text": "обратите",
+          "time": 2.36
+        },
+        {
+          "text": "внимание",
+          "time": 2.9
+        }
+      ]
+    },
+    {
+      "type": "sound",
+      "text": "Громкий фрагмент",
+      "start": 1,
+      "end": 2.0,
+      "peak_rms": 0.16357
+    },
+    {
+      "type": "sound",
+      "text": "Громкий фрагмент",
+      "start": 3,
+      "end": 4.0,
+      "peak_rms": 0.18543
+    },
+    {
+      "type": "speech",
+      "start": 3.18,
+      "end": 5.2,
+      "text": "на синее вагоны и красной двери.",
+      "words": [
+        {
+          "text": "на",
+          "time": 3.18
+        },
+        {
+          "text": "синее",
+          "time": 3.56
+        },
+        {
+          "text": "вагоны",
+          "time": 3.94
+        },
+        {
+          "text": "и",
+          "time": 4.3
+        },
+        {
+          "text": "красной",
+          "time": 4.46
+        },
+        {
+          "text": "двери.",
+          "time": 4.86
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "text": "car",
+      "start": 9.36,
+      "max_count": 1,
+      "end": 9.52
+    }
+  ]
+}
