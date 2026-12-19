@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+graphviz==0.21
+lxml==6.2.1
+pymorphy3==2.0.6
+requests==2.34.2
+rutermextract==0.3
+setuptools==80.10.2

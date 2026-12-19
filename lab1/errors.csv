@@ -1,0 +1,9 @@
+id,url,reason
+E1,https://www.evraz.com/ru/business/,ReadTimeout
+E2,https://www.evraz.com/ru/business/steel/,ReadTimeout
+M4,https://mechel.ru/production/metallurgy/,Мало текста
+B1,https://www.metalloinvest.com/about/,SSLError
+B2,https://www.metalloinvest.com/products/,SSLError
+P2,https://www.nornickel.ru/products/,HTTP 404
+R2,https://rusal.ru/about/history/,HTTP 404
+R3,https://rusal.ru/production/,Мало текста

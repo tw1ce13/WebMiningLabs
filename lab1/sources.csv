@@ -1,0 +1,37 @@
+id,title,url,country
+N1,НЛМК · группа,https://nlmk.com/ru/about/,Россия
+N2,НЛМК · история,https://nlmk.com/ru/about/history/,Россия
+N3,НЛМК · производство,https://nlmk.com/ru/about/business-model/,Россия
+N4,НЛМК · предприятия,https://nlmk.com/ru/about/group-structure/,Россия
+S1,Северсталь · компания,https://severstal.com/rus/about/,Россия
+S2,Северсталь · стратегия,https://severstal.com/rus/about/strategy/,Россия
+S3,Северсталь · структура,https://severstal.com/rus/about/structure/,Россия
+S4,Череповецкий комбинат,https://severstal.com/rus/about/structure/businesses/cherepovetskiy-metallurgicheskiy-kombinat/,Россия
+M1,Мечел · группа,https://mechel.ru/about/,Россия
+M2,Мечел · металлургия,https://mechel.ru/sector/steel/,Россия
+M3,Мечел · горная добыча,https://mechel.ru/sector/mining/,Россия
+M4,Мечел · продукция,https://mechel.ru/production/metallurgy/,Россия
+R1,РУСАЛ · компания,https://rusal.ru/about/,Россия
+R2,РУСАЛ · история,https://rusal.ru/about/history/,Россия
+R3,РУСАЛ · производство,https://rusal.ru/production/,Россия
+T1,ТМК · инвесторам,https://www.tmk-group.ru/ir,Россия
+T2,ТМК · компания,https://www.tmk-group.ru/about,Россия
+U1,Уральская Сталь,https://uralsteel.com/about/,Россия
+A1,Ашинский завод,https://www.amet.ru/,Россия
+K1,KAZ Minerals,https://www.kazminerals.com/ru/,Казахстан
+K2,ERG,https://erg.kz/ru,Казахстан
+O1,ОМК · Чусовой,https://omk.ru/factory/chusovoy/,Россия
+O2,ОМК · трубы,https://omk.ru/catalog/ldp/,Россия
+V1,ВСМПО-АВИСМА,https://vsmpo.ru/corporation/,Россия
+V2,ВСМПО · титан,https://vsmpo.ru/products/titan/,Россия
+C1,ММК · компания,https://mmk.ru/ru/about/,Россия
+C2,ММК · история,https://mmk.ru/ru/about/history/,Россия
+E1,ЕВРАЗ · бизнес,https://www.evraz.com/ru/business/,Россия
+E2,ЕВРАЗ · сталь,https://www.evraz.com/ru/business/steel/,Россия
+P1,Норникель · компания,https://www.nornickel.ru/company/,Россия
+P2,Норникель · продукция,https://www.nornickel.ru/products/,Россия
+B1,Металлоинвест,https://www.metalloinvest.com/about/,Россия
+B2,Металлоинвест · продукция,https://www.metalloinvest.com/products/,Россия
+D1,Металлургпром,https://metallurgprom.org/,Международный
+D2,Металлоснабжение и сбыт,https://www.metalinfo.ru/ru/,Россия
+D3,Металл Бюллетень,https://www.metalbulletin.ru/,Россия
