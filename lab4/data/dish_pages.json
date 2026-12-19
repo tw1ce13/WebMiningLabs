@@ -1,0 +1,518 @@
+{
+  "Пермь": [
+    {
+      "stage": "city",
+      "title": "Пельмени",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156074995",
+      "page_id": "wikipedia/81142",
+      "matches": [
+        "буузы",
+        "лапша",
+        "манты",
+        "пельмени",
+        "хинкали"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Пряник",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=155539175",
+      "page_id": "wikipedia/311359",
+      "matches": [
+        "пряник",
+        "щи"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Посикунчики",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=151819508",
+      "page_id": "wikipedia/8622019",
+      "matches": [
+        "пирожки",
+        "посикунчики"
+      ]
+    },
+    {
+      "stage": "guide",
+      "title": "Пермь",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=768227",
+      "page_id": "wikivoyage/1016",
+      "matches": [
+        "блины",
+        "пельмени",
+        "пирожки",
+        "посикунчики",
+        "шаньги",
+        "элеш",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Пельмени",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156074995",
+      "page_id": "wikipedia/81142",
+      "matches": [
+        "буузы",
+        "лапша",
+        "манты",
+        "пельмени",
+        "хинкали"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Шаньга",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=149038143",
+      "page_id": "wikipedia/1643287",
+      "matches": [
+        "блины",
+        "калитки",
+        "шаньги",
+        "щи"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Посикунчики",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=151819508",
+      "page_id": "wikipedia/8622019",
+      "matches": [
+        "пирожки",
+        "посикунчики"
+      ]
+    }
+  ],
+  "Кунгур": [
+    {
+      "stage": "guide",
+      "title": "Кунгур",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=768155",
+      "page_id": "wikivoyage/8175",
+      "matches": []
+    },
+    {
+      "stage": "region",
+      "title": "Пельмени",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156074995",
+      "page_id": "wikipedia/81142",
+      "matches": [
+        "буузы",
+        "лапша",
+        "манты",
+        "пельмени",
+        "хинкали"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Шаньга",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=149038143",
+      "page_id": "wikipedia/1643287",
+      "matches": [
+        "блины",
+        "калитки",
+        "шаньги",
+        "щи"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Посикунчики",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=151819508",
+      "page_id": "wikipedia/8622019",
+      "matches": [
+        "пирожки",
+        "посикунчики"
+      ]
+    }
+  ],
+  "Москва": [
+    {
+      "stage": "city",
+      "title": "Бешбармак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156082988",
+      "page_id": "wikipedia/259751",
+      "matches": [
+        "бешбармак",
+        "казы",
+        "кумыс",
+        "лапша"
+      ]
+    },
+    {
+      "stage": "guide",
+      "title": "Москва",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=787128",
+      "page_id": "wikivoyage/1488",
+      "matches": [
+        "блины",
+        "пирожки"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Борщ",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156111293",
+      "page_id": "wikipedia/124893",
+      "matches": [
+        "борщ",
+        "пельмени",
+        "щи"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Солянка (суп)",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=152949802",
+      "page_id": "wikipedia/348775",
+      "matches": [
+        "окрошка",
+        "расстегай",
+        "солянка",
+        "щи"
+      ]
+    }
+  ],
+  "Санкт-Петербург": [
+    {
+      "stage": "guide",
+      "title": "Санкт-Петербург",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=785775",
+      "page_id": "wikivoyage/1697",
+      "matches": [
+        "блины",
+        "корюшка",
+        "пышки"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Кулебяка",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=149724663",
+      "page_id": "wikipedia/808786",
+      "matches": [
+        "блины",
+        "калач",
+        "кулебяка",
+        "курник",
+        "расстегай",
+        "уха"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Расстегай",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=153541789",
+      "page_id": "wikipedia/990203",
+      "matches": [
+        "пирожки",
+        "расстегай",
+        "солянка",
+        "уха"
+      ]
+    }
+  ],
+  "Казань": [
+    {
+      "stage": "guide",
+      "title": "Казань",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=787885",
+      "page_id": "wikivoyage/1095",
+      "matches": [
+        "беляш",
+        "блины",
+        "губадия",
+        "чак-чак",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Татарская кухня",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=154154873",
+      "page_id": "wikipedia/198288",
+      "matches": [
+        "баурсак",
+        "беляш",
+        "бешбармак",
+        "блины",
+        "губадия",
+        "кыстыбый",
+        "лапша",
+        "пельмени",
+        "пирожки",
+        "плов",
+        "талкыш-калеве",
+        "чак-чак",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Бешбармак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156082988",
+      "page_id": "wikipedia/259751",
+      "matches": [
+        "бешбармак",
+        "казы",
+        "кумыс",
+        "лапша"
+      ]
+    }
+  ],
+  "Уфа": [
+    {
+      "stage": "city",
+      "title": "Кумыс",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=155599681",
+      "page_id": "wikipedia/84161",
+      "matches": [
+        "кумыс"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Чак-чак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=154782574",
+      "page_id": "wikipedia/249702",
+      "matches": [
+        "чак-чак",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Бешбармак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156082988",
+      "page_id": "wikipedia/259751",
+      "matches": [
+        "бешбармак",
+        "казы",
+        "кумыс",
+        "лапша"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Баурсак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=155506419",
+      "page_id": "wikipedia/743517",
+      "matches": [
+        "баурсак",
+        "чак-чак"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Эчпочмак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=154555441",
+      "page_id": "wikipedia/1135710",
+      "matches": [
+        "беляш",
+        "чак-чак",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Кыстыбый",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=152157158",
+      "page_id": "wikipedia/1879176",
+      "matches": [
+        "кыстыбый"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Губадия",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=155890872",
+      "page_id": "wikipedia/4549449",
+      "matches": [
+        "губадия",
+        "кулебяка"
+      ]
+    },
+    {
+      "stage": "guide",
+      "title": "Уфа",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=761761",
+      "page_id": "wikivoyage/2026",
+      "matches": [
+        "беляш",
+        "бешбармак",
+        "блины",
+        "казы",
+        "окрошка",
+        "пирожки",
+        "плов",
+        "пышки",
+        "элеш",
+        "эчпочмак"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Бешбармак",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156082988",
+      "page_id": "wikipedia/259751",
+      "matches": [
+        "бешбармак",
+        "казы",
+        "кумыс",
+        "лапша"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Башкирская кухня",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=154925665",
+      "page_id": "wikipedia/2551794",
+      "matches": [
+        "баурсак",
+        "бешбармак",
+        "губадия",
+        "казы",
+        "кумыс",
+        "лапша",
+        "манты",
+        "пельмени",
+        "чак-чак"
+      ]
+    }
+  ],
+  "Новосибирск": [
+    {
+      "stage": "city",
+      "title": "Пянсе",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156679136",
+      "page_id": "wikipedia/271314",
+      "matches": [
+        "пельмени",
+        "пирожки",
+        "пянсе"
+      ]
+    },
+    {
+      "stage": "guide",
+      "title": "Новосибирск",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=783048",
+      "page_id": "wikivoyage/409",
+      "matches": [
+        "блины"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Пельмени",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156074995",
+      "page_id": "wikipedia/81142",
+      "matches": [
+        "буузы",
+        "лапша",
+        "манты",
+        "пельмени",
+        "хинкали"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Сугудай",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156074893",
+      "page_id": "wikipedia/1263964",
+      "matches": [
+        "корюшка",
+        "сугудай"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Шаньга",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=149038143",
+      "page_id": "wikipedia/1643287",
+      "matches": [
+        "блины",
+        "калитки",
+        "шаньги",
+        "щи"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Курник (пирог)",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=152062528",
+      "page_id": "wikipedia/4699188",
+      "matches": [
+        "блины",
+        "курник"
+      ]
+    }
+  ],
+  "Хабаровск": [
+    {
+      "stage": "city",
+      "title": "Пянсе",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156679136",
+      "page_id": "wikipedia/271314",
+      "matches": [
+        "пельмени",
+        "пирожки",
+        "пянсе"
+      ]
+    },
+    {
+      "stage": "city",
+      "title": "Папоротник (блюдо)",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=153565690",
+      "page_id": "wikipedia/5748566",
+      "matches": [
+        "папоротник"
+      ]
+    },
+    {
+      "stage": "guide",
+      "title": "Хабаровск",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=758561",
+      "page_id": "wikivoyage/2082",
+      "matches": [
+        "блины",
+        "борщ"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Пянсе",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=156679136",
+      "page_id": "wikipedia/271314",
+      "matches": [
+        "пельмени",
+        "пирожки",
+        "пянсе"
+      ]
+    }
+  ],
+  "Петрозаводск": [
+    {
+      "stage": "guide",
+      "title": "Петрозаводск",
+      "url": "https://ru.wikivoyage.org/w/index.php?oldid=730945",
+      "page_id": "wikivoyage/1022",
+      "matches": [
+        "лохикейтто",
+        "уха"
+      ]
+    },
+    {
+      "stage": "region",
+      "title": "Карельская кухня",
+      "url": "https://ru.wikipedia.org/w/index.php?oldid=147114550",
+      "page_id": "wikipedia/1728741",
+      "matches": [
+        "калитки",
+        "пирожки",
+        "уха"
+      ]
+    }
+  ]
+}

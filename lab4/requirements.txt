@@ -1,0 +1,8 @@
+-r ../lab3/requirements.txt
+gensim==4.4.0
+pyLDAvis==3.4.1
+pymorphy3==2.0.6
+requests==2.34.2
+scikit-learn==1.10.0
+wordcloud==1.9.6
+threadpoolctl==3.8.0
