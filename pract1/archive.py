@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 import requests
 from bs4 import BeautifulSoup
 from warcio.archiveiterator import ArchiveIterator
+from warcio.exceptions import ArchiveLoadFailed
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / ".cache"
@@ -114,10 +115,17 @@ def page(record):
     data = download_part(
         record["filename"], int(record["offset"]), int(record["length"])
     )
+    try:
+        return parse_warc(data, record["url"])
+    except (ArchiveLoadFailed, EOFError) as exc:
+        raise ValueError("Повреждённая запись WARC") from exc
+
+
+def parse_warc(data, url):
     for entry in ArchiveIterator(BytesIO(data)):
-        if entry.rec_type != "response":
+        if entry.rec_type != "response" or entry.http_headers is None:
             continue
-        if entry.rec_headers.get_header("WARC-Target-URI") != record["url"]:
+        if entry.rec_headers.get_header("WARC-Target-URI") != url:
             raise ValueError("Адрес записи WARC не совпал с CDX")
         charset = (
             entry.http_headers.get_header("Content-Type", "")

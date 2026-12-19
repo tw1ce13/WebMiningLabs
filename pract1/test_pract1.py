@@ -47,3 +47,12 @@ class TestSearch(unittest.TestCase):
                 b"ru,a)/ x\nru,pstu)/a x\nru,pstu,do)/ x\nru,pstux)/ x\nru,z)/ x\n"
             )
             self.assertEqual(len(list(index_blocks(p, "pstu.ru"))), 3)
+
+    @patch("archive.download_part", return_value=b"invalid warc")
+    def test_broken_page(self, _):
+        from archive import page
+
+        with self.assertRaises(ValueError):
+            page(
+                {"filename": "bad.gz", "offset": 0, "length": 10, "url": "https://a.ru"}
+            )
