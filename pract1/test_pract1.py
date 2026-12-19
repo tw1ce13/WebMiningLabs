@@ -64,6 +64,7 @@ class TestSearch(unittest.TestCase):
         response = requests.Response()
         response.status_code = 504
         with (
+            patch("sys.stderr"),
             patch("pract1.api", side_effect=requests.HTTPError(response=response)),
             patch("pract1.direct", return_value=["row"]) as read,
         ):
